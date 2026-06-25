@@ -1,0 +1,21 @@
+name: codon_env
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pytorch=2.0.1
+  - torchvision
+  - torchaudio
+  - numpy=1.24
+  - pandas=1.5
+  - scikit-learn=1.2
+  - scipy=1.10
+  - matplotlib=3.7
+  - tqdm=4.65
+  - networkx=3.0
+  - pip
+  - pip:
+      - aaindex          # for AAIndex properties
+      - scoring-matrices # optional, fallback provided; install if desired
